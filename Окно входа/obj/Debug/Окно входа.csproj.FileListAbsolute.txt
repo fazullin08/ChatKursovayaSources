@@ -1,0 +1,12 @@
+C:\Users\Ilsaf\source\repos\Окно входа\Окно входа\bin\Debug\Окно входа.exe.config
+C:\Users\Ilsaf\source\repos\Окно входа\Окно входа\bin\Debug\Окно входа.exe
+C:\Users\Ilsaf\source\repos\Окно входа\Окно входа\bin\Debug\Окно входа.pdb
+C:\Users\Ilsaf\source\repos\Окно входа\Окно входа\obj\Debug\Окно входа.csproj.AssemblyReference.cache
+C:\Users\Ilsaf\source\repos\Окно входа\Окно входа\obj\Debug\Окно_входа.Properties.Resources.resources
+C:\Users\Ilsaf\source\repos\Окно входа\Окно входа\obj\Debug\Окно входа.csproj.GenerateResource.cache
+C:\Users\Ilsaf\source\repos\Окно входа\Окно входа\obj\Debug\Окно входа.csproj.CoreCompileInputs.cache
+C:\Users\Ilsaf\source\repos\Окно входа\Окно входа\obj\Debug\Окно входа.exe
+C:\Users\Ilsaf\source\repos\Окно входа\Окно входа\obj\Debug\Окно входа.pdb
+C:\Users\Ilsaf\source\repos\Окно входа\Окно входа\obj\Debug\Окно_входа.Form2.resources
+C:\Users\Ilsaf\source\repos\Окно входа\Окно входа\obj\Debug\Окно_входа.Form3.resources
+C:\Users\Ilsaf\source\repos\Окно входа\Окно входа\obj\Debug\Окно_входа.FormRegister.resources
